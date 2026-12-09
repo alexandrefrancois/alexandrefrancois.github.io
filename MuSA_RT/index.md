@@ -32,25 +32,16 @@ hide_title: true
   </div>
 </section>
 
-## User Guide
-
-Version 3.1
-
-### Quick Start
+## Quick Start
 
 <div class="guide-image">
-  <img src="assets/images/hero.png" alt="MuSA_RT 3D" width="560"/>
+  <img src="assets/images/hero.png" alt="MuSA_RT 3D" width="100%"/>
 </div>
 
 1. Start the app and give the app access permission to the microphone when prompted
-2. Tap on "3D" to navigate to the live 3D visualization screen.
-3. Play some music (or sing?): MuSA_RT should start reacting.
+2. Play some music (or sing?): MuSA_RT should start reacting.
 
-To try out the Augmented Reality mode, tap on "AR" (available only if the device supports AR).
-
-Note: MuSA_RT requires a microphone or some audio input device in order to function in Audio mode, or a MIDI input device to function in MIDI mode. MuSA_RT does not generate sound.
-
-### Spiral Array
+## Spiral Array
 
 The Spiral Array Model is a geometric model of tonality invented by Elaine Chew.
 
@@ -60,25 +51,44 @@ Pitch, triads and keys correspond to locations in the 3D space contained inside 
   <img src="assets/images/3D-spiral-array.png" alt="Spiral Array model of tonality" width="100%"/>
 </div>
 
-### Input
+## User Guide
 
-Select and configure **FFT** (live audio), **FFT from file**, **MIDI** or **Remote** input.
+Version 4.0.0
 
-#### FFT
+This version features a refreshed UX and uses a frequency tracking resonator bank to compute chroma in real-time from live audio or audio file, as input to MuSA's CEG algorithm.
+MIDI input, streaming between MuSA_RT instances on multiple devices and experimental AR mode remain unchanged.
+
+To open the menu, tap the hamburger icon in the top right of the screen.
 
 <div class="guide-image-grid" markdown="1">
-[<img src="assets/images/input-fft.png" alt="FFT (audio) input" width="200"/>](assets/images/input-fft.png)
+  [<img src="assets/images/menu.png" alt="MuSA_RT Menu"/>](assets/images/menu.png)
+</div>
+
+To try out the Augmented Reality mode, tap on "[AR]" in the menu (available only if the device supports AR).
+
+Note: MuSA_RT requires a microphone or some audio input device in order to function in Audio mode, or a MIDI input device to function in MIDI mode. MuSA_RT does not generate sound.
+
+### Input
+
+Select and configure **Audio** (live audio), **Audio from file**, **MIDI** or **Remote** input.
+The legacy options **FFT** (live audio) and **FFT from file** remain available for comparison.
+
+#### Audio
+
+<div class="guide-image-grid" markdown="1">
+[<img src="assets/images/input-audio.png" alt="Audio input"/>](assets/images/input-audio.png)
 </div>
 
 Select an audio input device from the dropdown list.  
-Visualize activation levels for pitch classes.
+Visualize activation levels for pitch classes, computed from tracking chromagram data.  
+Visualize tracking chromagram: pitch classes on the vertical axis, from C (bottom) to E (top), and time on the horizontal axis; brightness represents power, normalized per time slice. The stack on the right shows the current temporal slice of the spectrogram with octaves on the horizontal axis (increasing left to right). Tap on chromagram or stack to toggle the stack.
 
-#### FFT from file
+#### Audio from file
 
 <div class="guide-image-grid" markdown="1">
-[<img src="assets/images/input-fft-from-file-pick.png" alt="FFT (audio) input from file: pick file" width="200"/>](assets/images/input-fft-from-file-pick.png)
-[<img src="assets/images/input-fft-from-file-play.png" alt="FFT (audio) input from file: play" width="200"/>](assets/images/input-fft-from-file-play.png)
-[<img src="assets/images/input-fft-from-file-playing.png" alt="FFT (audio) input from file: playing" width="200"/>](assets/images/input-fft-from-file-playing.png)
+[<img src="assets/images/input-audio-from-file-pick.png" alt="Audio input from file: pick file"/>](assets/images/input-audio-from-file-pick.png)
+[<img src="assets/images/input-audio-from-file-play.png" alt="Audio input from file: play"/>](assets/images/input-audio-from-file-play.png)
+[<img src="assets/images/input-audio-from-file-playing.png" alt="Audio input from file: playing"/>](assets/images/input-audio-from-file-playing.png)
 </div>
 
 Tap on the note icon to open a file picker and select an audio file for input.  
@@ -88,16 +98,20 @@ Tap the note icon to select another file.
 #### MIDI
 
 <div class="guide-image-grid" markdown="1">
-[<img src="assets/images/input-midi.png" alt="MIDI input" width="200"/>](assets/images/input-midi.png)
-</div>
-
-<div class="guide-image-grid" markdown="1">
-[<img src="assets/images/input-midi-scan.png" alt="MIDI input: scan" width="200"/>](assets/images/input-midi-scan.png)
-[<img src="assets/images/midi-bt-not-connected.png" alt="MIDI input: BT device not connected" width="200"/>](assets/images/midi-bt-not-connected.png)
-[<img src="assets/images/input-midi-connected.png" alt="MIDI input: BT device connected" width="200"/>](assets/images/input-midi-connected.png)
+[<img src="assets/images/input-midi.png" alt="MIDI input"/>](assets/images/input-midi.png)
 </div>
 
 View connected MIDI devices. To connect to a Bluetooth MIDI device, tap the antenna button. Set the Bluetooth device in pairing mode. When the device appears in the list, tap the "Not Connected" label to connect.
+
+<div class="guide-image-grid" markdown="1">
+[<img src="assets/images/input-midi-bt-scan.png" alt="MIDI input: scan"/>](assets/images/input-midi-bt-scan.png)
+
+[<img src="assets/images/input-midi-bt-not-connected.png" alt="MIDI input: BT device not connected" width="200"/>](assets/images/input-midi-bt-not-connected.png)  
+[<img src="assets/images/input-midi-bt-connected.png" alt="MIDI input: BT device connected" width="200"/>](assets/images/input-midi-bt-connected.png)
+
+[<img src="assets/images/input-midi-bt-session.png" alt="MIDI input: BT session" width="200"/>](assets/images/input-midi-bt-session.png)
+
+</div>
 
 For input activation modeling, choose whether to use sustain pedal signal, and whether to apply an activation decay.
 The time constant determines how fast the activation decays (the larger the time constant, the slower the decay).
@@ -111,19 +125,22 @@ The time constant determines how fast the activation decays (the larger the time
 Connect to a [MuSA_RT streaming server](#streaming) to render the results of the analysis performed remotely. Server and receiving devices must be connected to the same local network.
 
 <div class="guide-image-grid" markdown="1">
-[<img src="assets/images/input-remote-not-connected.png" alt="Remote input: scan QR code" width="200"/>](assets/images/input-remote-not-connected.png)
-[<img src="assets/images/input-remote-connected.png" alt="Remote input: connected" width="200"/>](assets/images/input-remote-connected.png)
-[<img src="assets/images/input-remote-disconnected.png" alt="Remote input: disconnected" width="200"/>](assets/images/input-remote-disconnected.png)
+[<img src="assets/images/input-remote.png" alt="Remote input: scan QR code"/>](assets/images/input-remote.png)
 </div>
 
-Tap the QR code icon to scan the QR code on the [Streaming](#streaming) screen on the serving device to connect directly.  
-Alternately, enter the server URL manually and tap the antenna to connect.  
+Tap the QR code icon on the right to scan the QR code on the [Streaming](#streaming) screen on the serving device to connect directly.  
+Alternately, enter the server URL manually and tap the antenna on the left to connect.  
 When connected, tap the antenna again to disconnect.
+
+#### FFT and FFT from file (Legacy)
+
+Both FFT and FFT from file input options are still available for comparison with the tracking chromagram audio input.
+The FFT and FFT from file input options behave similarly to those for Audio and Audio from file as described above.
 
 ### Visuals Settings
 
 <div class="guide-image-grid" markdown="1">
-[<img src="assets/images/settings-visuals.png" alt="Visuals settings" width="200"/>](assets/images/settings-visuals.png)
+[<img src="assets/images/settings-visuals.png" alt="Visuals settings"/>](assets/images/settings-visuals.png)
 </div>
 
 #### Pitch / Triad / Key
@@ -147,7 +164,7 @@ Select **dark/light/auto** background mode.
 ### Spiral Array Settings
 
 <div class="guide-image-grid" markdown="1">
-[<img src="assets/images/settings-spiral-array.png" alt="Spiral Array settings" width="200"/>](assets/images/settings-spiral-array.png)
+[<img src="assets/images/settings-spiral-array.png" alt="Spiral Array settings"/>](assets/images/settings-spiral-array.png)
 </div>
 
 Adjust the parameters of the tonal analysis model.
@@ -163,8 +180,8 @@ Stream local analysis results to connected MuSA_RT instances in remote input mod
 Server and clients must be connected to the same local network.
 
 <div class="guide-image-grid" markdown="1">
-[<img src="assets/images/streaming-not-started.png" alt="Streaming: start server" width="200"/>](assets/images/streaming-not-started.png)
-[<img src="assets/images/streaming-started.png" alt="Streaming" width="200"/>](assets/images/streaming-started.png)
+[<img src="assets/images/streaming-not-started.png" alt="Streaming: start server"/>](assets/images/streaming-not-started.png)
+[<img src="assets/images/streaming-started.png" alt="Streaming"/>](assets/images/streaming-started.png)
 </div>
 
 Start server. The screen shows the URL for the server, the number of connected clients.
@@ -180,7 +197,7 @@ The MuSA_RT app does not collect or share your personal information.
 
 ## Credits
 
-MuSA_RT Copyright 2012-2024 Alexandre R. J. François.
+MuSA_RT Copyright 2012-2026 Alexandre R. J. François.
 
 MuSA_RT 1.0, released in 2012, was originally commissioned by Elaine Chew's [MuCoaCo Lab](http://mucoaco.blogspot.com) as part of the [Music on the Spiral Array . Real Time](http://musa-rt.blogspot.com) (MuSA.RT) project, and as companion software to her Springer ORMS Series book [Mathematical and Computational Modeling of Tonality: Theory and Applications (2014)](https://link.springer.com/book/10.1007/978-1-4614-9475-1).
 
@@ -192,3 +209,4 @@ MuSA_RT gratefully uses the following libraries:
 
 - [AudioKit v5](https://github.com/AudioKit/AudioKit) for audio and MIDI input and for low level audio processing (FFT)
 - [CodeScanner](https://github.com/twostraws/CodeScanner) for QR code scanning
+- [Oscillators](https://github.com/alexandrefrancois/Oscillators) for low level audio processing with a tracking resonator bank
