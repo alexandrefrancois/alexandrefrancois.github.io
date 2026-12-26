@@ -38,6 +38,10 @@ description: Software Engineer and Researcher
 
 <div class="highlight-list" markdown="1">
 
+<a href="/MuSA_RT/">MuSA_RT 4.0</a> is out! Twenty-five years on, it is the first version of the tonal analysis app to use a <a href="/Resonate">Resonate</a> tracking chromatogram for audio signal analysis.
+
+The open source [portable-resonate](https://github.com/alexandrefrancois/portable-resonate) project aims to provide a header-only standard C++ implementation of Resonate banks, SIMD ready, with [WebAssembly demos](https://alexandrefrancois.org/portable-resonate/). Try the [fixed frequencies spectrogram of live microphone input](https://alexandrefrancois.org/portable-resonate/spectrogram.html) in the browser.
+
 I gave a talk titled "[Low latency, high temporal and frequency resolution spectral analysis of audio signals: all about that phase](/assets/publications/FrancoisARJ-ADC26.pdf)" at the [Audio Developer Conference (ADC26)](https://audio.dev/adc-bristol-26/), Bristol, November 9-11, 2026.
 The video of last year's [ADC](https://audio.dev/archive/adc25-bristol/) talk, "[Real-time, low latency and high temporal resolution spectrograms](/assets/publications/FrancoisARJ-ADC25.pdf)," is available on [YouTube](https://youtu.be/QbNPA5QJ6OU).
 
@@ -95,6 +99,10 @@ This is building on the work that received the [Best Paper Award at last year's 
   <div class="item-card item-card--text">
     <a href="https://github.com/alexandrefrancois/noFFT">noFFT</a>
     <p>A reference implementation of the Resonate algorithm in C++ for Python.</p>
+  </div>
+  <div class="item-card item-card--text">
+    <a href="https://github.com/alexandrefrancois/portable-resonate">portable-resonate</a>
+    A header-only standard C++ implementation of Resonate banks, SIMD ready, with <a href="https://alexandrefrancois.org/portable-resonate/">WebAssembly demos</a>.
   </div>
   <div class="item-card item-card--text">
     <a href="https://github.com/alexandrefrancois/WheelControl">WheelControl</a>

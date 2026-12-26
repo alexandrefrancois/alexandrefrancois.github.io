@@ -120,6 +120,8 @@ A Resonate oscillator bank with adequately tuned resonators computes an arbitrar
   <figcaption>Mel-frequency power spectrograms of <a href="https://librosa.org">Librosa</a>'s Libri3 speech sample, computed from the constant-Q transform (CQT) and from a Resonate implementation (spectrogram display and CQT from Librosa, sampling rate: 22050Hz, hop length: 32 samples, 128 frequency bins from 0 to 8000Hz).</figcaption>
 </figure>
 
+The [portable-resonate](https://github.com/alexandrefrancois/portable-resonate) project offers [fixed frequencies spectrogram of live microphone input](https://alexandrefrancois.org/portable-resonate/spectrogram.html) in the browser.
+
 ### Tracking Spectrograms
 
 This [video](https://youtu.be/bnvK5Nll4Sg) presents screen recordings of real signal spectrograms computed in real-time with frequency tracking resonator banks.
@@ -339,6 +341,8 @@ London, Sept. 8-10, 2025.
 
 - The open source [Oscillators Swift package](https://github.com/alexandrefrancois/Oscillators) contains reference implementations in Swift and C++.
   The [Oscillators app](/Oscillators) demonstrates real-time spectrograms and derived audio features.
+
+- The open source [portable-resonate](https://github.com/alexandrefrancois/portable-resonate) project aims to provide a header-only standard C++ implementation of Resonate banks, SIMD ready, with [WebAssembly demos](https://alexandrefrancois.org/portable-resonate/).
 
 - The [Resonate YouTube playlist](https://www.youtube.com/playlist?list=PLVcB_ABiKC_cbemxXUUJXHAQsHEHxPOP1) features video captures of real-time demonstrations.
 
