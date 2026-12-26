@@ -7,42 +7,9 @@ This page lists my academic research projects.
 
 ## Research Interests
 
-- Software architecture for interactive systems
 - Dynamic models of perceptual and cognitive processes
 - Design and creativity
-
-### Software architecture
-
-#### Software Architecture for Immersipresence (SAI)
-
-SAI is a software architecture framework for the design, analysis and implementation of integrated media systems.
-
-Publications:
-[ComJnl 2011](/academia/publications#ComJnl2010),
-[NIME 2006](/academia/publications#NIME2006),
-[SACV](/academia/publications#SACV),
-[IMSC-05-003](/academia/publications#IMSC-05-003),
-[ICSE 2004](/academia/publications#ICSE2004),
-[IMSC-03-001](/academia/publications#IMSC-03-001),
-[MM 2000](/academia/publications#MM2000).
-
-Funding: IMSC (NSF-ERC)
-
-#### MFSM
-
-MFSM (Modular Flow scheduling Middleware) is an architectural middleware implementing the core elements of the SAI style. [[mfsm.sourceforge.net](http://mfsm.sourceforge.net)]
-
-Publications: [SACV](/academia/publications#SACV).
-
-Funding: IMSC (NSF-ERC)
-
-#### VisualSAI
-
-VisualSAI is a graphical environment for visually creating and analysing component-based architectural designs in the SAI style. [[visualsai.sourceforge.net](http://visualsai.sourceforge.net)]
-
-Publications: [IMSC-05-003](/academia/publications#IMSC-05-003).
-
-Funding: IMSC (NSF-ERC)
+- Software architecture for interactive systems
 
 ### Music computing
 
@@ -54,7 +21,7 @@ Publications:
 [ICMC 2026](/academia/publications#ICMC2026),
 [ICMC 2025](/academia/publications#ICMC2026).
 
-#### MIMI: Multi-modal Interaction for Musical Improvisation (with Elaine Chew and Dennis Thurmond)
+#### MIMI: Multi-modal Interaction for Musical Improvisation (with Elaine Chew, Dennis Thurmond and Isaac Schankler)
 
 MIMI is a multi-modal interactive musical improvisation system that explores the potential and powerful impact of visual feedback in performer-machine interaction. [[website](http://mimi-improv.blogspot.com)]
 
@@ -90,6 +57,39 @@ Publications:
 [NIME 2005](/academia/publications#NIME2005).
 
 Funding: IMSC (NSF-ERC) and NSF
+
+### Software architecture
+
+#### Software Architecture for Immersipresence (SAI)
+
+SAI is a software architecture framework for the design, analysis and implementation of integrated media systems.
+
+Publications:
+[ComJnl 2011](/academia/publications#ComJnl2010),
+[NIME 2006](/academia/publications#NIME2006),
+[SACV](/academia/publications#SACV),
+[IMSC-05-003](/academia/publications#IMSC-05-003),
+[ICSE 2004](/academia/publications#ICSE2004),
+[IMSC-03-001](/academia/publications#IMSC-03-001),
+[MM 2000](/academia/publications#MM2000).
+
+Funding: IMSC (NSF-ERC)
+
+#### MFSM
+
+MFSM (Modular Flow scheduling Middleware) is an architectural middleware implementing the core elements of the SAI style. [[mfsm.sourceforge.net](http://mfsm.sourceforge.net)]
+
+Publications: [SACV](/academia/publications#SACV).
+
+Funding: IMSC (NSF-ERC)
+
+#### VisualSAI
+
+VisualSAI is a graphical environment for visually creating and analysing component-based architectural designs in the SAI style. [[visualsai.sourceforge.net](http://visualsai.sourceforge.net)]
+
+Publications: [IMSC-05-003](/academia/publications#IMSC-05-003).
+
+Funding: IMSC (NSF-ERC)
 
 ### Interactive systems
 
