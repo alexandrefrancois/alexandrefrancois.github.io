@@ -17,9 +17,9 @@ pp. 251-258, Boston, MA, USA, 8-14 June 2025.
 
 Alexandre R.J. François, "An Architectural Framework for the Design, Analysis and Implementation of Interactive Systems," [_The Computer Journal_](https://academic.oup.com/comjnl) (2011), vol. 54, no. 7, pp. 1188-1204. doi: [10.1093/comjnl/bxq081](https://doi.org/10.1093/comjnl/bxq081). First published online November 10, 2010.
 
-Alexandre R.J. François, Elaine Chew and Dennis Thurmond, "Performer Centered Visual Feedback for Human-Machine Improvisation," [_ACM Computers in Entertainment_](https://dl.acm.org/magazine/cie), vol. 9, no. 3, November 2011, 13 pages. [ACM Digital Library](https://dl.acm.org/doi/10.1145/2027456.2027459)
+Alexandre R.J. François, Elaine Chew and Dennis Thurmond, "Performer Centered Visual Feedback for Human-Machine Improvisation," [_ACM Computers in Entertainment_](https://dl.acm.org/magazine/cie), vol. 9, no. 3, November 2011, 13 pages. [[ACM Digital Library](https://dl.acm.org/doi/10.1145/2027456.2027459)]
 
-Alexandre R. J. François, "Class-Wide Projects: Fostering Collaboration and Creativity in Computer Science Courses," _Proceedings of ACM Creativity & Cognition 2009_, pp. 369-370, Berkeley, CA, USA, 28 October 2009. [ACM Digital Library](https://dl.acm.org/doi/10.1145/1640233.1640305)
+Alexandre R. J. François, "Class-Wide Projects: Fostering Collaboration and Creativity in Computer Science Courses," _Proceedings of ACM Creativity & Cognition 2009_, pp. 369-370, Berkeley, CA, USA, 28 October 2009. [[ACM Digital Library](https://dl.acm.org/doi/10.1145/1640233.1640305)]
 
 Alexandre R.J. François, "Time and Perception in Music and Computation," in [_New Computational Paradigms for Computer Music_](https://www.editions-delatour.com/gb/science-of-music/1426-new-computational-paradigms-for-computer-music-9782752100542.html), G. Assayag and A. Gerzso Eds., Editions Delatour France / IRCAM, 2009, pp. 125-146.
 [[excerpt](brain-time-music-computing.md)]
@@ -123,7 +123,7 @@ Elaine Chew and Alexandre R. J. François, "MuSA.RT and the Pedal: The Role of t
 
 <p id="NIME2007"></p>
 
-Alexandre R. J. François, Elaine Chew and Dennis Thurmond, "Visual Feedback in Performer-Machine Interaction for Musical Improvisation," Proceedings of the International Conference on New Interfaces for Musical Expression, pp. 277-280, New York, NY, USA, June 2007.
+Alexandre R. J. François, Elaine Chew and Dennis Thurmond, "Visual Feedback in Performer-Machine Interaction for Musical Improvisation," Proceedings of the International Conference on New Interfaces for Musical Expression, pp. 277-280, New York, NY, USA, June 2007. [[ACM Digital Library](https://dl.acm.org/doi/10.1145/1279740.1279798)]
 
 <p id="MCM2007"></p>
 
