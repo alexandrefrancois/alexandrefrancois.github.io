@@ -342,7 +342,7 @@ London, Sept. 8-10, 2025.
 - The open source [Oscillators Swift package](https://github.com/alexandrefrancois/Oscillators) contains reference implementations in Swift and C++.
   The [Oscillators app](/Oscillators) demonstrates real-time spectrograms and derived audio features.
 
-- The open source [portable-resonate](https://github.com/alexandrefrancois/portable-resonate) project aims to provide a header-only standard C++ implementation of Resonate banks, SIMD ready, with [WebAssembly demos](https://alexandrefrancois.org/portable-resonate/).
+- The open source [portable-resonate](https://github.com/alexandrefrancois/portable-resonate) project offers a header-only standard C++ implementation of Resonate banks, SIMD ready, with [WebAssembly demos](https://alexandrefrancois.org/portable-resonate/), including real-time [spectrum](https://alexandrefrancois.org/portable-resonate/live.html) and [spectrogram](https://alexandrefrancois.org/portable-resonate/spectrogram.html) from live microphone input in the browser.
 
 - The [Resonate YouTube playlist](https://www.youtube.com/playlist?list=PLVcB_ABiKC_cbemxXUUJXHAQsHEHxPOP1) features video captures of real-time demonstrations.
 
