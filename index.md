@@ -40,7 +40,7 @@ description: Software Engineer and Researcher
 
 <a href="/MuSA_RT/">MuSA_RT 4.0</a> is out! Twenty-five years on, it is the first version of the tonal analysis app to use a <a href="/Resonate">Resonate</a> tracking chromatogram for audio signal analysis.
 
-The open source [portable-resonate](https://github.com/alexandrefrancois/portable-resonate) project aims to provide a header-only standard C++ implementation of Resonate banks, SIMD ready, with [WebAssembly demos](https://alexandrefrancois.org/portable-resonate/). Try the [fixed frequencies spectrogram of live microphone input](https://alexandrefrancois.org/portable-resonate/spectrogram.html) in the browser.
+The open source [portable-resonate](https://github.com/alexandrefrancois/portable-resonate) project aims to provide a header-only standard C++ implementation of Resonate banks, SIMD ready, with [WebAssembly demos](https://alexandrefrancois.org/portable-resonate/). Try the real-time [spectrum](https://alexandrefrancois.org/portable-resonate/live.html) and [spectrogram](https://alexandrefrancois.org/portable-resonate/spectrogram.html) from live microphone input in the browser.
 
 I gave a talk titled "[Low latency, high temporal and frequency resolution spectral analysis of audio signals: all about that phase](/assets/publications/FrancoisARJ-ADC26.pdf)" at the [Audio Developer Conference (ADC26)](https://audio.dev/adc-bristol-26/), Bristol, November 9-11, 2026.
 The video of last year's [ADC](https://audio.dev/archive/adc25-bristol/) talk, "[Real-time, low latency and high temporal resolution spectrograms](/assets/publications/FrancoisARJ-ADC25.pdf)," is available on [YouTube](https://youtu.be/QbNPA5QJ6OU).
