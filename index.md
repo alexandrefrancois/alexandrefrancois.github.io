@@ -40,14 +40,14 @@ description: Software Engineer and Researcher
 
 <a href="/MuSA_RT/">MuSA_RT 4.0</a> is out! Twenty-five years on, it is the first version of the tonal analysis app to use a <a href="/Resonate">Resonate</a> tracking chromatogram for audio signal analysis.
 
-The open source [portable-resonate](https://github.com/alexandrefrancois/portable-resonate) project aims to provide a header-only standard C++ implementation of Resonate banks, SIMD ready, with [WebAssembly demos](https://alexandrefrancois.org/portable-resonate/). Try the real-time [spectrum](https://alexandrefrancois.org/portable-resonate/live.html) and [spectrogram](https://alexandrefrancois.org/portable-resonate/spectrogram.html) from live microphone input in the browser.
+The open source [PortableResonate](https://github.com/alexandrefrancois/PortableResonate) project provides a header-only standard C++ implementation of Resonate banks, SIMD ready, with [WebAssembly demos](https://alexandrefrancois.org/PortableResonate/). Try the [fixed frequencies spectrogram of live microphone input](https://alexandrefrancois.org/PortableResonate/spectrogram.html) in the browser.
 
 I gave a talk titled "[Low latency, high temporal and frequency resolution spectral analysis of audio signals: all about that phase](/assets/publications/FrancoisARJ-ADC26.pdf)" at the [Audio Developer Conference (ADC26)](https://audio.dev/adc-bristol-26/), Bristol, November 9-11, 2026.
 The video of last year's [ADC](https://audio.dev/archive/adc25-bristol/) talk, "[Real-time, low latency and high temporal resolution spectrograms](/assets/publications/FrancoisARJ-ADC25.pdf)," is available on [YouTube](https://youtu.be/QbNPA5QJ6OU).
 
 I presented my paper "[Real-Time, Low-Latency, High Resolution Audio Spectral Analysis: Phase Matters](/assets/publications/FrancoisARJ-ICMC2026.pdf)" at the [2026 International Computer Music Conference](https://icmc2026.ligeti-zentrum.de) (ICMC) on May 14 2026.
 [[Demo video on YouTube]](https://www.youtube.com/watch?v=bnvK5Nll4Sg)  
-This is building on the work that received the [Best Paper Award at last year's ICMC](/assets/publications/FrancoisARJ-ICMC2025.pdf), where I introduced the Resonate model.
+This is building on the work that received the [Best Paper Award at ICMC 2025](/assets/publications/FrancoisARJ-ICMC2025.pdf), where I introduced the Resonate model.
 
 ## Published Apps
 
@@ -101,8 +101,8 @@ This is building on the work that received the [Best Paper Award at last year's 
     <p>A reference implementation of the Resonate algorithm in C++ for Python.</p>
   </div>
   <div class="item-card item-card--text">
-    <a href="https://github.com/alexandrefrancois/portable-resonate">portable-resonate</a>
-    A header-only standard C++ implementation of Resonate banks, SIMD ready, with <a href="https://alexandrefrancois.org/portable-resonate/">WebAssembly demos</a>.
+    <a href="https://github.com/alexandrefrancois/PortableResonate">PortableResonate</a>
+    A header-only standard C++ implementation of Resonate banks, SIMD ready, with <a href="https://alexandrefrancois.org/PortableResonate/">WebAssembly demos</a>.
   </div>
   <div class="item-card item-card--text">
     <a href="https://github.com/alexandrefrancois/WheelControl">WheelControl</a>

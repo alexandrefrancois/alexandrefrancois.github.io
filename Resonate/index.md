@@ -120,7 +120,7 @@ A Resonate oscillator bank with adequately tuned resonators computes an arbitrar
   <figcaption>Mel-frequency power spectrograms of <a href="https://librosa.org">Librosa</a>'s Libri3 speech sample, computed from the constant-Q transform (CQT) and from a Resonate implementation (spectrogram display and CQT from Librosa, sampling rate: 22050Hz, hop length: 32 samples, 128 frequency bins from 0 to 8000Hz).</figcaption>
 </figure>
 
-The [portable-resonate](https://github.com/alexandrefrancois/portable-resonate) project offers [fixed frequencies spectrogram of live microphone input](https://alexandrefrancois.org/portable-resonate/spectrogram.html) in the browser.
+The [PortableResonate](https://github.com/alexandrefrancois/PortableResonate) project demonstrates real-time [fixed frequencies spectrogram of live microphone input](https://alexandrefrancois.org/PortableResonate/spectrogram.html) in the browser.
 
 ### Tracking Spectrograms
 
@@ -135,6 +135,8 @@ The actual time resolution limit for spectral data is the same as that of the in
     <img src="https://img.youtube.com/vi/bnvK5Nll4Sg/maxresdefault.jpg" alt="Mel-frequency scale spectrograms"/>
   </a>
 </figure>
+
+The [PortableResonate](https://github.com/alexandrefrancois/PortableResonate) project demonstrates real-time [tracking spectrogram of live microphone input](https://alexandrefrancois.org/PortableResonate/spectrogram.html) in the browser.
 
 <p id="synthesis"></p>
 
@@ -342,7 +344,7 @@ London, Sept. 8-10, 2025.
 - The open source [Oscillators Swift package](https://github.com/alexandrefrancois/Oscillators) contains reference implementations in Swift and C++.
   The [Oscillators app](/Oscillators) demonstrates real-time spectrograms and derived audio features.
 
-- The open source [portable-resonate](https://github.com/alexandrefrancois/portable-resonate) project offers a header-only standard C++ implementation of Resonate banks, SIMD ready, with [WebAssembly demos](https://alexandrefrancois.org/portable-resonate/), including real-time [spectrum](https://alexandrefrancois.org/portable-resonate/live.html) and [spectrogram](https://alexandrefrancois.org/portable-resonate/spectrogram.html) from live microphone input in the browser.
+- The open source [PortableResonate](https://github.com/alexandrefrancois/PortableResonate) project offers a header-only standard C++ implementation of Resonate banks, SIMD ready, with [WebAssembly demos](https://alexandrefrancois.org/PortableResonate/), including real-time [spectrum](https://alexandrefrancois.org/PortableResonate/live.html) and [spectrogram](https://alexandrefrancois.org/PortableResonate/spectrogram.html) from live microphone input in the browser.
 
 - The [Resonate YouTube playlist](https://www.youtube.com/playlist?list=PLVcB_ABiKC_cbemxXUUJXHAQsHEHxPOP1) features video captures of real-time demonstrations.
 
